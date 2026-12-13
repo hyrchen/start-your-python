@@ -22,24 +22,24 @@
     "icons:generate": "npm run icons:desktop && npm run icons:android"
   },
   "dependencies": {
-    "@capacitor/android": "^7.4.2",
+    "@capacitor/android": "^7.6.9",
     "@capacitor/core": "^7.4.2",
     "@tauri-apps/api": "^2.0.0",
     "marked": "^15.0.12",
     "pinia": "^2.1.7",
-    "vue": "^3.4.21",
+    "vue": "^3.5.47",
     "vue-router": "^4.3.0"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
-    "@capacitor/cli": "^7.4.2",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0",
     "@tauri-apps/cli": "^2.0.0",
     "@vitejs/plugin-vue": "^5.0.4",
     "@vue/test-utils": "^2.4.6",
     "jsdom": "^26.0.0",
     "typescript": "^5.4.2",
-    "vite": "^5.2.0",
-    "vitest": "^3.2.4",
+    "vite": "^8.4.2",
+    "vitest": "^4.1.11",
     "vue-tsc": "^2.0.6"
   }
 }
